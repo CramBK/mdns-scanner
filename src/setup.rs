@@ -28,10 +28,7 @@ pub(super) fn setup() -> color_eyre::Result<Option<(AppConfig, KeyBindings)>> {
                 mds_cli::cli::Commands::CheckKeymap { file } => {
                     match KeyBindings::validate_and_report(file) {
                         Ok(report) => println!("{report}"),
-                        Err(e) => {
-                            eprintln!("{e}");
-                            std::process::exit(1);
-                        }
+                        Err(e) => return Err(color_eyre::eyre::eyre!("{e}")),
                     }
                     return Ok(None);
                 }
