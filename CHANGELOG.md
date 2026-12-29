@@ -18,6 +18,7 @@
 - `url`: 2.5.8 → 2.5.9 ([#339](https://github.com/CramBK/mdns-scanner/pull/339))
 - `pin-project-lite`: 0.2.17 → 0.2.19 ([#339](https://github.com/CramBK/mdns-scanner/pull/339))
 - Replace unmaintained `chrono` with `jiff` for log timestamps.
+- `serde_json`: 1.0.154 → 1.0.157 (fixes [RUSTSEC-2026-0649](https://osv.dev/vulnerability/RUSTSEC-2026-0649), [RUSTSEC-2026-0650](https://osv.dev/vulnerability/RUSTSEC-2026-0650), [RUSTSEC-2026-0659](https://osv.dev/vulnerability/RUSTSEC-2026-0659))
 
 ## [1.0.2] - 2026-10-29
 
