@@ -147,7 +147,7 @@ impl NetworkScanner {
             IoThreads::Dynamic => self.host_resources.max_threads(),
             IoThreads::Fixed(count) => count,
         };
-        let target_threads = max_threads.get() / num_network_interfaces.get();
+        let target_threads = max_threads.get() / num_network_interfaces;
         let result = Self::MIN_THREADS_PER_SCAN.get().max(target_threads);
         NonZero::new(result).expect("Result is guaranteed to be >= MIN_THREADS_PER_SCAN")
     }
@@ -222,7 +222,7 @@ impl NetworkScanner {
             if num_iface.get() == 1 {
                 log::debug!("Network scan will use at most {threads_per_scan} I/O threads");
             } else {
-                let threads_per_iface = threads_per_scan.get() / num_iface.get();
+                let threads_per_iface = threads_per_scan.get() / num_iface;
                 log::debug!(
                     "Network scan will use at most {threads_per_scan} I/O threads across {num_iface} interfaces ({threads_per_iface}/interface)"
                 );
