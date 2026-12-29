@@ -2,6 +2,10 @@
 
 ## [unreleased]
 
+### Added
+
+- Add `groma` for AST-aware pull request labels and summary comments.
+
 ### Dependencies
 
 - `log`: 0.4.34 → 0.4.35 ([#335](https://github.com/CramBK/mdns-scanner/pull/335))
