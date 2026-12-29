@@ -117,7 +117,7 @@ pub(crate) async fn self_update(
             };
 
             eprintln!(
-                "success: {direction} mdns-scanner {version_information}! https://github.com/CramBL/mdns-scanner/releases/tag/{}",
+                "success: {direction} mdns-scanner {version_information}! https://github.com/CramBK/mdns-scanner/releases/tag/{}",
                 result.new_version_tag
             );
         }

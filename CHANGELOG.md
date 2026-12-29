@@ -4,19 +4,19 @@
 
 ### Dependencies
 
-- `log`: 0.4.34 → 0.4.35 ([#335](https://github.com/CramBL/mdns-scanner/pull/335))
-- `regex`: 1.13.1 → 1.13.2 ([#339](https://github.com/CramBL/mdns-scanner/pull/339))
-- `ratatui-textarea`: 0.9.3 → 0.9.5 ([#339](https://github.com/CramBL/mdns-scanner/pull/339))
-- `rlimit`: 0.11.0 → 0.12.0 ([#339](https://github.com/CramBL/mdns-scanner/pull/339))
-- `smallvec`: 1.16.4 → 1.16.6 ([#339](https://github.com/CramBL/mdns-scanner/pull/339))
-- `toml`: 1.1.8+spec-1.1.0 → 1.2.3+spec-1.1.0 ([#339](https://github.com/CramBL/mdns-scanner/pull/339))
-- `toml_edit`: 0.25.17+spec-1.1.0 → 0.25.21+spec-1.1.0 ([#339](https://github.com/CramBL/mdns-scanner/pull/339))
-- `rstest`: 0.28.0 → 0.29.1 ([#339](https://github.com/CramBL/mdns-scanner/pull/339))
-- `hickory-proto`: 0.26.3 → 0.26.4 ([#339](https://github.com/CramBL/mdns-scanner/pull/339))
-- `anyhow`: 1.0.104 → 1.0.105 ([#339](https://github.com/CramBL/mdns-scanner/pull/339))
-- `zip`: 9.1.3 → 9.9.0 ([#339](https://github.com/CramBL/mdns-scanner/pull/339))
-- `url`: 2.5.8 → 2.5.9 ([#339](https://github.com/CramBL/mdns-scanner/pull/339))
-- `pin-project-lite`: 0.2.17 → 0.2.19 ([#339](https://github.com/CramBL/mdns-scanner/pull/339))
+- `log`: 0.4.34 → 0.4.35 ([#335](https://github.com/CramBK/mdns-scanner/pull/335))
+- `regex`: 1.13.1 → 1.13.2 ([#339](https://github.com/CramBK/mdns-scanner/pull/339))
+- `ratatui-textarea`: 0.9.3 → 0.9.5 ([#339](https://github.com/CramBK/mdns-scanner/pull/339))
+- `rlimit`: 0.11.0 → 0.12.0 ([#339](https://github.com/CramBK/mdns-scanner/pull/339))
+- `smallvec`: 1.16.4 → 1.16.6 ([#339](https://github.com/CramBK/mdns-scanner/pull/339))
+- `toml`: 1.1.8+spec-1.1.0 → 1.2.3+spec-1.1.0 ([#339](https://github.com/CramBK/mdns-scanner/pull/339))
+- `toml_edit`: 0.25.17+spec-1.1.0 → 0.25.21+spec-1.1.0 ([#339](https://github.com/CramBK/mdns-scanner/pull/339))
+- `rstest`: 0.28.0 → 0.29.1 ([#339](https://github.com/CramBK/mdns-scanner/pull/339))
+- `hickory-proto`: 0.26.3 → 0.26.4 ([#339](https://github.com/CramBK/mdns-scanner/pull/339))
+- `anyhow`: 1.0.104 → 1.0.105 ([#339](https://github.com/CramBK/mdns-scanner/pull/339))
+- `zip`: 9.1.3 → 9.9.0 ([#339](https://github.com/CramBK/mdns-scanner/pull/339))
+- `url`: 2.5.8 → 2.5.9 ([#339](https://github.com/CramBK/mdns-scanner/pull/339))
+- `pin-project-lite`: 0.2.17 → 0.2.19 ([#339](https://github.com/CramBK/mdns-scanner/pull/339))
 - Replace unmaintained `chrono` with `jiff` for log timestamps.
 
 ## [1.0.2] - 2026-10-29
@@ -26,37 +26,37 @@
 - Raise the minimum supported Rust version to 1.95.0 and update `parking_lot` to 0.13.0, `aes` to 0.9.3, and `uuid` to 1.29.0.
 - Refresh `Cargo.lock`, including `zip` 9.1.3, `lzma-rust2` 0.23.0, and `typed-path` 0.13.0.
 - Update the `tempfile` dependency on `getrandom` to 0.4.3.
-- Update `rustls`/`rustls-webpki`/`ctutils`/`webpki-root-certs` to fix various vulnerabilities ([#329](https://github.com/CramBL/mdns-scanner/pull/329))
-- `ratatui-textarea`: 0.9.2 → 0.9.3 ([#329](https://github.com/CramBL/mdns-scanner/pull/329))
-- `dns-lookup`: 4.0.1 → 4.0.2 ([#329](https://github.com/CramBL/mdns-scanner/pull/329))
-- `insta`: 1.48.0 → 1.49.0 ([#329](https://github.com/CramBL/mdns-scanner/pull/329))
-- `tokio`: 1.53.1 → 1.54.1 ([#332](https://github.com/CramBL/mdns-scanner/pull/332))
-- `axoupdater`: 0.10.2 → 0.10.3 ([#332](https://github.com/CramBL/mdns-scanner/pull/332))
-- `smallvec`: 1.16.2 → 1.16.3 ([#332](https://github.com/CramBL/mdns-scanner/pull/332))
-- `proptest`: 1.11.0 → 1.12.0 ([#332](https://github.com/CramBL/mdns-scanner/pull/332))
-- `rstest`: 0.27.0 → 0.28.0 ([#332](https://github.com/CramBL/mdns-scanner/pull/332))
-- `arboard`: 3.6.1 → 3.7.0 ([#332](https://github.com/CramBL/mdns-scanner/pull/332))
-- `zip`: 8.6.0 → 9.0.5 ([#332](https://github.com/CramBL/mdns-scanner/pull/332))
+- Update `rustls`/`rustls-webpki`/`ctutils`/`webpki-root-certs` to fix various vulnerabilities ([#329](https://github.com/CramBK/mdns-scanner/pull/329))
+- `ratatui-textarea`: 0.9.2 → 0.9.3 ([#329](https://github.com/CramBK/mdns-scanner/pull/329))
+- `dns-lookup`: 4.0.1 → 4.0.2 ([#329](https://github.com/CramBK/mdns-scanner/pull/329))
+- `insta`: 1.48.0 → 1.49.0 ([#329](https://github.com/CramBK/mdns-scanner/pull/329))
+- `tokio`: 1.53.1 → 1.54.1 ([#332](https://github.com/CramBK/mdns-scanner/pull/332))
+- `axoupdater`: 0.10.2 → 0.10.3 ([#332](https://github.com/CramBK/mdns-scanner/pull/332))
+- `smallvec`: 1.16.2 → 1.16.3 ([#332](https://github.com/CramBK/mdns-scanner/pull/332))
+- `proptest`: 1.11.0 → 1.12.0 ([#332](https://github.com/CramBK/mdns-scanner/pull/332))
+- `rstest`: 0.27.0 → 0.28.0 ([#332](https://github.com/CramBK/mdns-scanner/pull/332))
+- `arboard`: 3.6.1 → 3.7.0 ([#332](https://github.com/CramBK/mdns-scanner/pull/332))
+- `zip`: 8.6.0 → 9.0.5 ([#332](https://github.com/CramBK/mdns-scanner/pull/332))
 
 ## [1.0.1] - 2026-09-30
 
 ### Fixed
 
-- Join the mDNS multicast group for DNS-SD discovery so responses sent to `224.0.0.251:5353` are received, as required by [RFC 6762 5.2](https://www.rfc-editor.org/rfc/rfc6762.html#section-5.2) ([#315](https://github.com/CramBL/mdns-scanner/issues/315)).
-- Ignore Known Answers in mDNS query packets during DNS-SD discovery, as required by [RFC 6762 7.1](https://www.rfc-editor.org/rfc/rfc6762.html#section-7.1); [18.2](https://www.rfc-editor.org/rfc/rfc6762.html#section-18.2) defines the query/response bit ([#316](https://github.com/CramBL/mdns-scanner/issues/316)).
-- Ignore mDNS responses from UDP source ports other than 5353 or with a non-zero OPCODE, as required by [RFC 6762 6](https://www.rfc-editor.org/rfc/rfc6762.html#section-6) and [18.3](https://www.rfc-editor.org/rfc/rfc6762.html#section-18.3) ([#317](https://github.com/CramBL/mdns-scanner/issues/317)).
-- Correct IPv4 host counts and scanning ranges, including `/0`, `/31`, and `/32` networks, [RFC 3021 2.1](https://www.rfc-editor.org/rfc/rfc3021.html#section-2.1) treats both `/31` addresses as hosts on point-to-point links ([#321](https://github.com/CramBL/mdns-scanner/issues/321)).
-- DNS-SD service-type enumeration now recognizes PTR owner names regardless of letter case, as required by [RFC 1035 2.3.3](https://www.rfc-editor.org/rfc/rfc1035.html#section-2.3.3) ([#320](https://github.com/CramBL/mdns-scanner/issues/320)).
+- Join the mDNS multicast group for DNS-SD discovery so responses sent to `224.0.0.251:5353` are received, as required by [RFC 6762 5.2](https://www.rfc-editor.org/rfc/rfc6762.html#section-5.2) ([#315](https://github.com/CramBK/mdns-scanner/issues/315)).
+- Ignore Known Answers in mDNS query packets during DNS-SD discovery, as required by [RFC 6762 7.1](https://www.rfc-editor.org/rfc/rfc6762.html#section-7.1); [18.2](https://www.rfc-editor.org/rfc/rfc6762.html#section-18.2) defines the query/response bit ([#316](https://github.com/CramBK/mdns-scanner/issues/316)).
+- Ignore mDNS responses from UDP source ports other than 5353 or with a non-zero OPCODE, as required by [RFC 6762 6](https://www.rfc-editor.org/rfc/rfc6762.html#section-6) and [18.3](https://www.rfc-editor.org/rfc/rfc6762.html#section-18.3) ([#317](https://github.com/CramBK/mdns-scanner/issues/317)).
+- Correct IPv4 host counts and scanning ranges, including `/0`, `/31`, and `/32` networks, [RFC 3021 2.1](https://www.rfc-editor.org/rfc/rfc3021.html#section-2.1) treats both `/31` addresses as hosts on point-to-point links ([#321](https://github.com/CramBK/mdns-scanner/issues/321)).
+- DNS-SD service-type enumeration now recognizes PTR owner names regardless of letter case, as required by [RFC 1035 2.3.3](https://www.rfc-editor.org/rfc/rfc1035.html#section-2.3.3) ([#320](https://github.com/CramBK/mdns-scanner/issues/320)).
 
 ### Dependencies
 
-- `dns-lookup`: 3.0.1 → 4.0.1 ([#314](https://github.com/CramBL/mdns-scanner/pull/314))
-- `dirs`: 6.0.0 → 7.0.0 ([#314](https://github.com/CramBL/mdns-scanner/pull/314))
-- `rstest`: 0.26.1 → 0.27.0 ([#314](https://github.com/CramBL/mdns-scanner/pull/314))
+- `dns-lookup`: 3.0.1 → 4.0.1 ([#314](https://github.com/CramBK/mdns-scanner/pull/314))
+- `dirs`: 6.0.0 → 7.0.0 ([#314](https://github.com/CramBK/mdns-scanner/pull/314))
+- `rstest`: 0.26.1 → 0.27.0 ([#314](https://github.com/CramBK/mdns-scanner/pull/314))
 
 ## [1.0.0] - 2026-09-24
 
-MDNS Scanner now runs on Android (Termux), see the [readme installation section for details](https://github.com/CramBL/mdns-scanner#on-android-with-termux)
+MDNS Scanner now runs on Android (Termux), see the [readme installation section for details](https://github.com/CramBK/mdns-scanner#on-android-with-termux)
 
 ### Added
 
@@ -80,11 +80,11 @@ MDNS Scanner now runs on Android (Termux), see the [readme installation section 
 ### Dependencies
 
 - Run `cargo update` (fixes [RUSTSEC-2026-0253](https://osv.dev/vulnerability/RUSTSEC-2026-0253))
-- `tokio`: 1.53.0 → 1.53.1 ([#284](https://github.com/CramBL/mdns-scanner/pull/284))
-- `toml`: 1.1.2+spec-1.1.0 → 1.1.3+spec-1.1.0 ([#284](https://github.com/CramBL/mdns-scanner/pull/284))
-- `toml_edit`: 0.25.12+spec-1.1.0 → 0.25.13+spec-1.1.0 ([#284](https://github.com/CramBL/mdns-scanner/pull/284))
-- `thiserror`: 2.0.18 → 2.0.19 ([#284](https://github.com/CramBL/mdns-scanner/pull/284))
-- `clap`: 4.6.2 → 4.6.4 ([#284](https://github.com/CramBL/mdns-scanner/pull/284))
+- `tokio`: 1.53.0 → 1.53.1 ([#284](https://github.com/CramBK/mdns-scanner/pull/284))
+- `toml`: 1.1.2+spec-1.1.0 → 1.1.3+spec-1.1.0 ([#284](https://github.com/CramBK/mdns-scanner/pull/284))
+- `toml_edit`: 0.25.12+spec-1.1.0 → 0.25.13+spec-1.1.0 ([#284](https://github.com/CramBK/mdns-scanner/pull/284))
+- `thiserror`: 2.0.18 → 2.0.19 ([#284](https://github.com/CramBK/mdns-scanner/pull/284))
+- `clap`: 4.6.2 → 4.6.4 ([#284](https://github.com/CramBK/mdns-scanner/pull/284))
 
 ## [0.27.5] - 2026-07-19
 
@@ -94,13 +94,13 @@ fixes a rare miscompilation that could affect previous versions.
 ### Dependencies
 
 - Update Rust from 1.94 to 1.97.1
-- `console`: 0.16.3 → 0.16.4 ([#279](https://github.com/CramBL/mdns-scanner/pull/279))
-- `tokio`: 1.52.3 → 1.53.0 ([#281](https://github.com/CramBL/mdns-scanner/pull/281))
-- `tikv-jemallocator`: 0.6.1 → 0.7.0 ([#281](https://github.com/CramBL/mdns-scanner/pull/281))
-- `socket2`: 0.6.4 → 0.6.5 ([#281](https://github.com/CramBL/mdns-scanner/pull/281))
-- `regex`: 1.12.4 → 1.13.1 ([#281](https://github.com/CramBL/mdns-scanner/pull/281))
-- `clap`: 4.6.1 → 4.6.2 ([#281](https://github.com/CramBL/mdns-scanner/pull/281))
-- `anyhow`: 1.0.103 → 1.0.104 ([#281](https://github.com/CramBL/mdns-scanner/pull/281))
+- `console`: 0.16.3 → 0.16.4 ([#279](https://github.com/CramBK/mdns-scanner/pull/279))
+- `tokio`: 1.52.3 → 1.53.0 ([#281](https://github.com/CramBK/mdns-scanner/pull/281))
+- `tikv-jemallocator`: 0.6.1 → 0.7.0 ([#281](https://github.com/CramBK/mdns-scanner/pull/281))
+- `socket2`: 0.6.4 → 0.6.5 ([#281](https://github.com/CramBK/mdns-scanner/pull/281))
+- `regex`: 1.12.4 → 1.13.1 ([#281](https://github.com/CramBK/mdns-scanner/pull/281))
+- `clap`: 4.6.1 → 4.6.2 ([#281](https://github.com/CramBK/mdns-scanner/pull/281))
+- `anyhow`: 1.0.103 → 1.0.104 ([#281](https://github.com/CramBK/mdns-scanner/pull/281))
 
 ## [0.27.4] - 2026-07-03
 
@@ -134,16 +134,16 @@ This release is primarily a maintenance update, but it includes a major version 
 - `pastey`: 0.2.1 → 0.2.3
 - `zip`: 8.5.1 → 8.6.0
 - Run `cargo update`
-- `socket2`: 0.6.3 → 0.6.4 ([#271](https://github.com/CramBL/mdns-scanner/pull/271))
-- `chrono`: 0.4.44 → 0.4.45 ([#273](https://github.com/CramBL/mdns-scanner/pull/273))
-- `regex`: 1.12.3 → 1.12.4 ([#273](https://github.com/CramBL/mdns-scanner/pull/273))
-- `log`: 0.4.30 → 0.4.32 ([#273](https://github.com/CramBL/mdns-scanner/pull/273))
-- `smallvec`: 1.15.1 → 1.15.2 ([#273](https://github.com/CramBL/mdns-scanner/pull/273))
-- `insta`: 1.47.2 → 1.48.0 ([#273](https://github.com/CramBL/mdns-scanner/pull/273))
-- `tikv-jemallocator`: 0.6.1 → 0.7.0 ([#274](https://github.com/CramBL/mdns-scanner/pull/274))
-- `ratatui`: 0.30.0 → 0.30.2 ([#274](https://github.com/CramBL/mdns-scanner/pull/274))
-- `config`: 0.15.22 → 0.15.24 ([#274](https://github.com/CramBL/mdns-scanner/pull/274))
-- `tui-popup`: 0.7.4 → 0.7.6 ([#274](https://github.com/CramBL/mdns-scanner/pull/274))
+- `socket2`: 0.6.3 → 0.6.4 ([#271](https://github.com/CramBK/mdns-scanner/pull/271))
+- `chrono`: 0.4.44 → 0.4.45 ([#273](https://github.com/CramBK/mdns-scanner/pull/273))
+- `regex`: 1.12.3 → 1.12.4 ([#273](https://github.com/CramBK/mdns-scanner/pull/273))
+- `log`: 0.4.30 → 0.4.32 ([#273](https://github.com/CramBK/mdns-scanner/pull/273))
+- `smallvec`: 1.15.1 → 1.15.2 ([#273](https://github.com/CramBK/mdns-scanner/pull/273))
+- `insta`: 1.47.2 → 1.48.0 ([#273](https://github.com/CramBK/mdns-scanner/pull/273))
+- `tikv-jemallocator`: 0.6.1 → 0.7.0 ([#274](https://github.com/CramBK/mdns-scanner/pull/274))
+- `ratatui`: 0.30.0 → 0.30.2 ([#274](https://github.com/CramBK/mdns-scanner/pull/274))
+- `config`: 0.15.22 → 0.15.24 ([#274](https://github.com/CramBK/mdns-scanner/pull/274))
+- `tui-popup`: 0.7.4 → 0.7.6 ([#274](https://github.com/CramBK/mdns-scanner/pull/274))
 
 ## [0.27.1] - 2026-04-15
 
@@ -174,13 +174,13 @@ This release is primarily a maintenance update, but it includes a major version 
 
 ### Dependencies
 
-- `toml_edit`: 0.25.7+spec-1.1.0 → 0.25.8+spec-1.1.0 ([#240](https://github.com/CramBL/mdns-scanner/pull/240))
-- `proptest`: 1.10.0 → 1.11.0 ([#240](https://github.com/CramBL/mdns-scanner/pull/240))
-- `semver`: 1.0.27 → 1.0.28 ([#247](https://github.com/CramBL/mdns-scanner/pull/247))
-- `insta`: 1.46.3 → 1.47.2 ([#247](https://github.com/CramBL/mdns-scanner/pull/247))
-- `tokio`: 1.50.0 → 1.51.1 ([#249](https://github.com/CramBL/mdns-scanner/pull/249))
-- `tui-popup`: 0.7.2 → 0.7.4 ([#249](https://github.com/CramBL/mdns-scanner/pull/249))
-- `zip`: 8.4.0 → 8.5.1 ([#249](https://github.com/CramBL/mdns-scanner/pull/249))
+- `toml_edit`: 0.25.7+spec-1.1.0 → 0.25.8+spec-1.1.0 ([#240](https://github.com/CramBK/mdns-scanner/pull/240))
+- `proptest`: 1.10.0 → 1.11.0 ([#240](https://github.com/CramBK/mdns-scanner/pull/240))
+- `semver`: 1.0.27 → 1.0.28 ([#247](https://github.com/CramBK/mdns-scanner/pull/247))
+- `insta`: 1.46.3 → 1.47.2 ([#247](https://github.com/CramBK/mdns-scanner/pull/247))
+- `tokio`: 1.50.0 → 1.51.1 ([#249](https://github.com/CramBK/mdns-scanner/pull/249))
+- `tui-popup`: 0.7.2 → 0.7.4 ([#249](https://github.com/CramBK/mdns-scanner/pull/249))
+- `zip`: 8.4.0 → 8.5.1 ([#249](https://github.com/CramBK/mdns-scanner/pull/249))
 - Run `cargo update`
 
 ## [0.26.3] - 2026-03-23
@@ -191,12 +191,12 @@ This release is primarily a maintenance update, but it includes a major version 
 
 ### Dependencies
 
-- `toml`: 0.9.12+spec-1.1.0 → 1.0.6+spec-1.1.0 ([#235](https://github.com/CramBL/mdns-scanner/pull/235))
-- `toml_edit`: 0.24.1+spec-1.1.0 → 0.25.4+spec-1.1.0 ([#235](https://github.com/CramBL/mdns-scanner/pull/235))
-- `console`: 0.16.2 → 0.16.3 ([#237](https://github.com/CramBL/mdns-scanner/pull/237))
-- `config`: 0.15.19 → 0.15.21 ([#237](https://github.com/CramBL/mdns-scanner/pull/237))
-- `tempfile`: 3.26.0 → 3.27.0 ([#237](https://github.com/CramBL/mdns-scanner/pull/237))
-- `clap`: 4.5.60 → 4.6.0 ([#237](https://github.com/CramBL/mdns-scanner/pull/237))
+- `toml`: 0.9.12+spec-1.1.0 → 1.0.6+spec-1.1.0 ([#235](https://github.com/CramBK/mdns-scanner/pull/235))
+- `toml_edit`: 0.24.1+spec-1.1.0 → 0.25.4+spec-1.1.0 ([#235](https://github.com/CramBK/mdns-scanner/pull/235))
+- `console`: 0.16.2 → 0.16.3 ([#237](https://github.com/CramBK/mdns-scanner/pull/237))
+- `config`: 0.15.19 → 0.15.21 ([#237](https://github.com/CramBK/mdns-scanner/pull/237))
+- `tempfile`: 3.26.0 → 3.27.0 ([#237](https://github.com/CramBK/mdns-scanner/pull/237))
+- `clap`: 4.5.60 → 4.6.0 ([#237](https://github.com/CramBK/mdns-scanner/pull/237))
 
 ## [0.26.2] - 2026-03-07
 
@@ -206,16 +206,16 @@ This release is primarily a maintenance update, but it includes a major version 
 
 ### Dependencies
 
-- `tempfile`: 3.24.0 → 3.25.0 ([#226](https://github.com/CramBL/mdns-scanner/pull/226))
-- `proptest`: 1.9.0 → 1.10.0 ([#226](https://github.com/CramBL/mdns-scanner/pull/226))
+- `tempfile`: 3.24.0 → 3.25.0 ([#226](https://github.com/CramBK/mdns-scanner/pull/226))
+- `proptest`: 1.9.0 → 1.10.0 ([#226](https://github.com/CramBK/mdns-scanner/pull/226))
 - `axoupdater`: 0.9.1 → 0.10.0
-- `tokio`: 1.49.0 → 1.50.0 ([#230](https://github.com/CramBL/mdns-scanner/pull/230))
-- `chrono`: 0.4.43 → 0.4.44 ([#230](https://github.com/CramBL/mdns-scanner/pull/230))
-- `strum`: 0.27.2 → 0.28.0 ([#230](https://github.com/CramBL/mdns-scanner/pull/230))
-- `socket2`: 0.6.2 → 0.6.3 ([#230](https://github.com/CramBL/mdns-scanner/pull/230))
-- `clap`: 4.5.57 → 4.5.60 ([#230](https://github.com/CramBL/mdns-scanner/pull/230))
-- `anyhow`: 1.0.100 → 1.0.102 ([#230](https://github.com/CramBL/mdns-scanner/pull/230))
-- `zip`: 7.2.0 → 8.2.0 ([#230](https://github.com/CramBL/mdns-scanner/pull/230))
+- `tokio`: 1.49.0 → 1.50.0 ([#230](https://github.com/CramBK/mdns-scanner/pull/230))
+- `chrono`: 0.4.43 → 0.4.44 ([#230](https://github.com/CramBK/mdns-scanner/pull/230))
+- `strum`: 0.27.2 → 0.28.0 ([#230](https://github.com/CramBK/mdns-scanner/pull/230))
+- `socket2`: 0.6.2 → 0.6.3 ([#230](https://github.com/CramBK/mdns-scanner/pull/230))
+- `clap`: 4.5.57 → 4.5.60 ([#230](https://github.com/CramBK/mdns-scanner/pull/230))
+- `anyhow`: 1.0.100 → 1.0.102 ([#230](https://github.com/CramBK/mdns-scanner/pull/230))
+- `zip`: 7.2.0 → 8.2.0 ([#230](https://github.com/CramBK/mdns-scanner/pull/230))
 - Run `cargo update`
 
 ## [0.26.1] - 2026-02-03
@@ -230,21 +230,21 @@ This release is primarily a maintenance update, but it includes a major version 
 
 ### Dependencies
 
-- `console`: 0.16.1 → 0.16.2 ([#215](https://github.com/CramBL/mdns-scanner/pull/215))
-- `toml_edit`: 0.23.9 → 0.24.0+spec-1.1.0 ([#215](https://github.com/CramBL/mdns-scanner/pull/215))
-- `pastey`: 0.2.0 → 0.2.1 ([#215](https://github.com/CramBL/mdns-scanner/pull/215))
-- `reqwest`: 0.12.24 → 0.12.28 ([#215](https://github.com/CramBL/mdns-scanner/pull/215))
-- `tokio`: 1.48.0 → 1.49.0 ([#221](https://github.com/CramBL/mdns-scanner/pull/221))
-- `chrono`: 0.4.42 → 0.4.43 ([#221](https://github.com/CramBL/mdns-scanner/pull/221))
-- `socket2`: 0.6.1 → 0.6.2 ([#221](https://github.com/CramBL/mdns-scanner/pull/221))
-- `ratatui`: 0.29.0 → 0.30.0 ([#221](https://github.com/CramBL/mdns-scanner/pull/221))
-- `rlimit`: 0.10.2 → 0.11.0 ([#221](https://github.com/CramBL/mdns-scanner/pull/221))
-- `toml`: 0.9.8 → 0.9.11+spec-1.1.0 ([#221](https://github.com/CramBL/mdns-scanner/pull/221))
-- `thiserror`: 2.0.17 → 2.0.18 ([#221](https://github.com/CramBL/mdns-scanner/pull/221))
-- `insta`: 1.44.3 → 1.46.3 ([#221](https://github.com/CramBL/mdns-scanner/pull/221))
-- `clap`: 4.5.53 → 4.5.56 ([#221](https://github.com/CramBL/mdns-scanner/pull/221))
-- `tui-popup`: 0.6.2 → 0.7.2 ([#221](https://github.com/CramBL/mdns-scanner/pull/221))
-- `zip`: 6.0.0 → 7.2.0 ([#221](https://github.com/CramBL/mdns-scanner/pull/221))
+- `console`: 0.16.1 → 0.16.2 ([#215](https://github.com/CramBK/mdns-scanner/pull/215))
+- `toml_edit`: 0.23.9 → 0.24.0+spec-1.1.0 ([#215](https://github.com/CramBK/mdns-scanner/pull/215))
+- `pastey`: 0.2.0 → 0.2.1 ([#215](https://github.com/CramBK/mdns-scanner/pull/215))
+- `reqwest`: 0.12.24 → 0.12.28 ([#215](https://github.com/CramBK/mdns-scanner/pull/215))
+- `tokio`: 1.48.0 → 1.49.0 ([#221](https://github.com/CramBK/mdns-scanner/pull/221))
+- `chrono`: 0.4.42 → 0.4.43 ([#221](https://github.com/CramBK/mdns-scanner/pull/221))
+- `socket2`: 0.6.1 → 0.6.2 ([#221](https://github.com/CramBK/mdns-scanner/pull/221))
+- `ratatui`: 0.29.0 → 0.30.0 ([#221](https://github.com/CramBK/mdns-scanner/pull/221))
+- `rlimit`: 0.10.2 → 0.11.0 ([#221](https://github.com/CramBK/mdns-scanner/pull/221))
+- `toml`: 0.9.8 → 0.9.11+spec-1.1.0 ([#221](https://github.com/CramBK/mdns-scanner/pull/221))
+- `thiserror`: 2.0.17 → 2.0.18 ([#221](https://github.com/CramBK/mdns-scanner/pull/221))
+- `insta`: 1.44.3 → 1.46.3 ([#221](https://github.com/CramBK/mdns-scanner/pull/221))
+- `clap`: 4.5.53 → 4.5.56 ([#221](https://github.com/CramBK/mdns-scanner/pull/221))
+- `tui-popup`: 0.6.2 → 0.7.2 ([#221](https://github.com/CramBK/mdns-scanner/pull/221))
+- `zip`: 6.0.0 → 7.2.0 ([#221](https://github.com/CramBK/mdns-scanner/pull/221))
 
 ## [0.26.0] - 2025-12-07
 
@@ -267,9 +267,9 @@ This release is primarily a maintenance update, but it includes a major version 
 ### Dependencies
 
 - Run cargo update
-- `clap`: 4.5.51 → 4.5.53 ([#199](https://github.com/CramBL/mdns-scanner/pull/199))
-- `pastey`: 0.1.1 → 0.2.0 ([#199](https://github.com/CramBL/mdns-scanner/pull/199))
-- `insta`: 1.43.2 → 1.44.3 ([#201](https://github.com/CramBL/mdns-scanner/pull/201))
+- `clap`: 4.5.51 → 4.5.53 ([#199](https://github.com/CramBK/mdns-scanner/pull/199))
+- `pastey`: 0.1.1 → 0.2.0 ([#199](https://github.com/CramBK/mdns-scanner/pull/199))
+- `insta`: 1.43.2 → 1.44.3 ([#201](https://github.com/CramBK/mdns-scanner/pull/201))
 
 ## [0.25.2] - 2025-11-24
 
@@ -279,7 +279,7 @@ This release is primarily a maintenance update, but it includes a major version 
 
 ### Fixed
 
-- [#196](https://github.com/CramBL/mdns-scanner/issues/196): panic on invalid gauge ratio
+- [#196](https://github.com/CramBK/mdns-scanner/issues/196): panic on invalid gauge ratio
 
 ### Dependencies
 
@@ -305,7 +305,7 @@ This release is primarily a maintenance update, but it includes a major version 
 ### Fixed
 
 - Fix `RTT` stats periodically getting overwritten
-- Fix [#186](https://github.com/CramBL/mdns-scanner/issues/186): table stayed scrolled down when a search term was applied that filtered out items in view, but scrolling up a bit would fill the view with items again.
+- Fix [#186](https://github.com/CramBK/mdns-scanner/issues/186): table stayed scrolled down when a search term was applied that filtered out items in view, but scrolling up a bit would fill the view with items again.
 
 ## [0.24.1] - 2025-10-31
 
@@ -313,21 +313,21 @@ This release is primarily a maintenance update, but it includes a major version 
 
 - Update actions
 - Update `dist` to latest
-- `serde`: 1.0.219 → 1.0.224 ([#173](https://github.com/CramBL/mdns-scanner/pull/173))
-- `semver`: 1.0.26 → 1.0.27 ([#173](https://github.com/CramBL/mdns-scanner/pull/173))
-- `config`: 0.15.15 → 0.15.16 ([#173](https://github.com/CramBL/mdns-scanner/pull/173))
-- `toml_edit`: 0.23.4 → 0.23.5 ([#173](https://github.com/CramBL/mdns-scanner/pull/173))
-- `toml`: 0.9.5 → 0.9.6 ([#173](https://github.com/CramBL/mdns-scanner/pull/173))
-- `proptest`: 1.7.0 → 1.8.0 ([#174](https://github.com/CramBL/mdns-scanner/pull/174))
-- `anyhow`: 1.0.99 → 1.0.100 ([#174](https://github.com/CramBL/mdns-scanner/pull/174))
-- `tempfile`: 3.21.0 → 3.23.0 ([#176](https://github.com/CramBL/mdns-scanner/pull/176))
-- `thiserror`: 2.0.16 → 2.0.17 ([#176](https://github.com/CramBL/mdns-scanner/pull/176))
-- `parking_lot`: 0.12.4 → 0.12.5 ([#179](https://github.com/CramBL/mdns-scanner/pull/179))
-- `socket2`: 0.6.0 → 0.6.1 ([#181](https://github.com/CramBL/mdns-scanner/pull/181))
-- `regex`: 1.11.2 → 1.12.2 ([#181](https://github.com/CramBL/mdns-scanner/pull/181))
-- `clap`: 4.5.47 → 4.5.49 ([#181](https://github.com/CramBL/mdns-scanner/pull/181))
-- `reqwest`: 0.12.23 → 0.12.24 ([#181](https://github.com/CramBL/mdns-scanner/pull/181))
-- `zip`: 5.0.0 → 6.0.0 ([#181](https://github.com/CramBL/mdns-scanner/pull/181))
+- `serde`: 1.0.219 → 1.0.224 ([#173](https://github.com/CramBK/mdns-scanner/pull/173))
+- `semver`: 1.0.26 → 1.0.27 ([#173](https://github.com/CramBK/mdns-scanner/pull/173))
+- `config`: 0.15.15 → 0.15.16 ([#173](https://github.com/CramBK/mdns-scanner/pull/173))
+- `toml_edit`: 0.23.4 → 0.23.5 ([#173](https://github.com/CramBK/mdns-scanner/pull/173))
+- `toml`: 0.9.5 → 0.9.6 ([#173](https://github.com/CramBK/mdns-scanner/pull/173))
+- `proptest`: 1.7.0 → 1.8.0 ([#174](https://github.com/CramBK/mdns-scanner/pull/174))
+- `anyhow`: 1.0.99 → 1.0.100 ([#174](https://github.com/CramBK/mdns-scanner/pull/174))
+- `tempfile`: 3.21.0 → 3.23.0 ([#176](https://github.com/CramBK/mdns-scanner/pull/176))
+- `thiserror`: 2.0.16 → 2.0.17 ([#176](https://github.com/CramBK/mdns-scanner/pull/176))
+- `parking_lot`: 0.12.4 → 0.12.5 ([#179](https://github.com/CramBK/mdns-scanner/pull/179))
+- `socket2`: 0.6.0 → 0.6.1 ([#181](https://github.com/CramBK/mdns-scanner/pull/181))
+- `regex`: 1.11.2 → 1.12.2 ([#181](https://github.com/CramBK/mdns-scanner/pull/181))
+- `clap`: 4.5.47 → 4.5.49 ([#181](https://github.com/CramBK/mdns-scanner/pull/181))
+- `reqwest`: 0.12.23 → 0.12.24 ([#181](https://github.com/CramBK/mdns-scanner/pull/181))
+- `zip`: 5.0.0 → 6.0.0 ([#181](https://github.com/CramBK/mdns-scanner/pull/181))
 
 ## [0.24.0] - 2025-09-13
 
@@ -337,14 +337,14 @@ This release is primarily a maintenance update, but it includes a major version 
 
 ### Dependencies
 
-- `mimalloc`: 0.1.47 → 0.1.48 ([#167](https://github.com/CramBL/mdns-scanner/pull/167))
-- `insta`: 1.43.1 → 1.43.2 ([#167](https://github.com/CramBL/mdns-scanner/pull/167))
-- `console`: 0.16.0 → 0.16.1 ([#167](https://github.com/CramBL/mdns-scanner/pull/167))
-- `chrono`: 0.4.41 → 0.4.42 ([#167](https://github.com/CramBL/mdns-scanner/pull/167))
-- `config`: 0.15.14 → 0.15.15 ([#167](https://github.com/CramBL/mdns-scanner/pull/167))
-- `log`: 0.4.27 → 0.4.28 ([#167](https://github.com/CramBL/mdns-scanner/pull/167))
-- `clap`: 4.5.45 → 4.5.47 ([#167](https://github.com/CramBL/mdns-scanner/pull/167))
-- `zip`: 4.5.0 → 5.0.0 ([#167](https://github.com/CramBL/mdns-scanner/pull/167))
+- `mimalloc`: 0.1.47 → 0.1.48 ([#167](https://github.com/CramBK/mdns-scanner/pull/167))
+- `insta`: 1.43.1 → 1.43.2 ([#167](https://github.com/CramBK/mdns-scanner/pull/167))
+- `console`: 0.16.0 → 0.16.1 ([#167](https://github.com/CramBK/mdns-scanner/pull/167))
+- `chrono`: 0.4.41 → 0.4.42 ([#167](https://github.com/CramBK/mdns-scanner/pull/167))
+- `config`: 0.15.14 → 0.15.15 ([#167](https://github.com/CramBK/mdns-scanner/pull/167))
+- `log`: 0.4.27 → 0.4.28 ([#167](https://github.com/CramBK/mdns-scanner/pull/167))
+- `clap`: 4.5.45 → 4.5.47 ([#167](https://github.com/CramBK/mdns-scanner/pull/167))
+- `zip`: 4.5.0 → 5.0.0 ([#167](https://github.com/CramBK/mdns-scanner/pull/167))
 
 ## [0.23.1] - 2025-08-26
 
@@ -355,17 +355,17 @@ This release is primarily a maintenance update, but it includes a major version 
 
 ### Dependencies
 
-- `config`: 0.15.13 → 0.15.14 ([#160](https://github.com/CramBL/mdns-scanner/pull/160))
-- `clap`: 4.5.44 → 4.5.45 ([#160](https://github.com/CramBL/mdns-scanner/pull/160))
-- `anyhow`: 1.0.98 → 1.0.99 ([#160](https://github.com/CramBL/mdns-scanner/pull/160))
-- `reqwest`: 0.12.22 → 0.12.23 ([#160](https://github.com/CramBL/mdns-scanner/pull/160))
-- `regex`: 1.11.1 → 1.11.2 ([#163](https://github.com/CramBL/mdns-scanner/pull/163))
-- `dns-lookup`: 2.1.0 → 2.1.1 ([#163](https://github.com/CramBL/mdns-scanner/pull/163))
-- `tempfile`: 3.20.0 → 3.21.0 ([#163](https://github.com/CramBL/mdns-scanner/pull/163))
-- `thiserror`: 2.0.13 → 2.0.16 ([#163](https://github.com/CramBL/mdns-scanner/pull/163))
-- `toml_edit`: 0.23.3 → 0.23.4 ([#163](https://github.com/CramBL/mdns-scanner/pull/163))
-- `arboard`: 3.6.0 → 3.6.1 ([#163](https://github.com/CramBL/mdns-scanner/pull/163))
-- `zip`: 4.3.0 → 4.5.0 ([#163](https://github.com/CramBL/mdns-scanner/pull/163))
+- `config`: 0.15.13 → 0.15.14 ([#160](https://github.com/CramBK/mdns-scanner/pull/160))
+- `clap`: 4.5.44 → 4.5.45 ([#160](https://github.com/CramBK/mdns-scanner/pull/160))
+- `anyhow`: 1.0.98 → 1.0.99 ([#160](https://github.com/CramBK/mdns-scanner/pull/160))
+- `reqwest`: 0.12.22 → 0.12.23 ([#160](https://github.com/CramBK/mdns-scanner/pull/160))
+- `regex`: 1.11.1 → 1.11.2 ([#163](https://github.com/CramBK/mdns-scanner/pull/163))
+- `dns-lookup`: 2.1.0 → 2.1.1 ([#163](https://github.com/CramBK/mdns-scanner/pull/163))
+- `tempfile`: 3.20.0 → 3.21.0 ([#163](https://github.com/CramBK/mdns-scanner/pull/163))
+- `thiserror`: 2.0.13 → 2.0.16 ([#163](https://github.com/CramBK/mdns-scanner/pull/163))
+- `toml_edit`: 0.23.3 → 0.23.4 ([#163](https://github.com/CramBK/mdns-scanner/pull/163))
+- `arboard`: 3.6.0 → 3.6.1 ([#163](https://github.com/CramBK/mdns-scanner/pull/163))
+- `zip`: 4.3.0 → 4.5.0 ([#163](https://github.com/CramBK/mdns-scanner/pull/163))
 
 ## [0.23.0] - 2025-08-17
 
@@ -381,8 +381,8 @@ This release is primarily a maintenance update, but it includes a major version 
 
 ### Fixed
 
-- [#147](https://github.com/CramBL/mdns-scanner/issues/147) Log and discard key/value pairs in TXT records with invalid UTF-8 instead of displaying the lossy representation (where invalid characters are replaced by �)
-- [#148](https://github.com/CramBL/mdns-scanner/issues/148) Ensure graceful column width scaling for the IP info table
+- [#147](https://github.com/CramBK/mdns-scanner/issues/147) Log and discard key/value pairs in TXT records with invalid UTF-8 instead of displaying the lossy representation (where invalid characters are replaced by �)
+- [#148](https://github.com/CramBK/mdns-scanner/issues/148) Ensure graceful column width scaling for the IP info table
 - Don't render emojis if locale does not indicate UTF-8 support or the terminal is not a tty
 - Ignore empty ignore patterns, which when compiled to regex would exclude all network interfaces
 
@@ -401,19 +401,19 @@ This release is primarily a maintenance update, but it includes a major version 
 
 ### Fixed
 
-- [#143](https://github.com/CramBL/mdns-scanner/issues/143): Log error instead of crashing on partially resolved DNS-SD service with no associated IP
+- [#143](https://github.com/CramBK/mdns-scanner/issues/143): Log error instead of crashing on partially resolved DNS-SD service with no associated IP
 - Update `slab` from `0.4.10` to `0.4.11` to fix out-of-bounds access [RUSTSEC-2025-0047](https://rustsec.org/advisories/RUSTSEC-2025-0047)
 
 ### Dependencies
 
-- `tokio`: 1.47.0 → 1.47.1 ([#138](https://github.com/CramBL/mdns-scanner/pull/138))
-- `toml_edit`: 0.23.2 → 0.23.3 ([#138](https://github.com/CramBL/mdns-scanner/pull/138))
-- `toml`: 0.9.3 → 0.9.5 ([#138](https://github.com/CramBL/mdns-scanner/pull/138))
-- `crate-ci/typos`: 1.34.0 → 1.35.1 ([#139](https://github.com/CramBL/mdns-scanner/pull/139))
-- `cargo-bins/cargo-binstall`: 1.14.2 → 1.14.3 ([#139](https://github.com/CramBL/mdns-scanner/pull/139))
-- `dns-lookup`: 2.0.4 → 2.1.0 ([#142](https://github.com/CramBL/mdns-scanner/pull/142))
-- `clap`: 4.5.41 → 4.5.44 ([#142](https://github.com/CramBL/mdns-scanner/pull/142))
-- `thiserror`: 2.0.12 → 2.0.13 ([#142](https://github.com/CramBL/mdns-scanner/pull/142))
+- `tokio`: 1.47.0 → 1.47.1 ([#138](https://github.com/CramBK/mdns-scanner/pull/138))
+- `toml_edit`: 0.23.2 → 0.23.3 ([#138](https://github.com/CramBK/mdns-scanner/pull/138))
+- `toml`: 0.9.3 → 0.9.5 ([#138](https://github.com/CramBK/mdns-scanner/pull/138))
+- `crate-ci/typos`: 1.34.0 → 1.35.1 ([#139](https://github.com/CramBK/mdns-scanner/pull/139))
+- `cargo-bins/cargo-binstall`: 1.14.2 → 1.14.3 ([#139](https://github.com/CramBK/mdns-scanner/pull/139))
+- `dns-lookup`: 2.0.4 → 2.1.0 ([#142](https://github.com/CramBK/mdns-scanner/pull/142))
+- `clap`: 4.5.41 → 4.5.44 ([#142](https://github.com/CramBK/mdns-scanner/pull/142))
+- `thiserror`: 2.0.12 → 2.0.13 ([#142](https://github.com/CramBK/mdns-scanner/pull/142))
 
 ## [0.22.2] - 2025-08-01
 
@@ -444,10 +444,10 @@ This release is primarily a maintenance update, but it includes a major version 
 
 ### Dependencies
 
-- `tokio`: 1.46.1 → 1.47.0 ([#125](https://github.com/CramBL/mdns-scanner/pull/125))
-- `socket2`: 0.5.10 → 0.6.0 ([#125](https://github.com/CramBL/mdns-scanner/pull/125))
-- `toml`: 0.9.2 → 0.9.3 ([#125](https://github.com/CramBL/mdns-scanner/pull/125))
-- `cargo-bins/cargo-binstall`: 1.14.1 → 1.14.2 ([#124](https://github.com/CramBL/mdns-scanner/pull/124))
+- `tokio`: 1.46.1 → 1.47.0 ([#125](https://github.com/CramBK/mdns-scanner/pull/125))
+- `socket2`: 0.5.10 → 0.6.0 ([#125](https://github.com/CramBK/mdns-scanner/pull/125))
+- `toml`: 0.9.2 → 0.9.3 ([#125](https://github.com/CramBK/mdns-scanner/pull/125))
+- `cargo-bins/cargo-binstall`: 1.14.1 → 1.14.2 ([#124](https://github.com/CramBK/mdns-scanner/pull/124))
 
 ## [0.21.0] - 2025-07-24
 
@@ -460,9 +460,9 @@ This release is primarily a maintenance update, but it includes a major version 
 
 ### Dependencies
 
-- `axoupdater`: 0.9.0 → 0.9.1 ([#112](https://github.com/CramBL/mdns-scanner/pull/112))
-- `strum`: 0.27.1 → 0.27.2 ([#112](https://github.com/CramBL/mdns-scanner/pull/112))
-- `toml_edit`: 0.23.1 → 0.23.2 ([#112](https://github.com/CramBL/mdns-scanner/pull/112))
+- `axoupdater`: 0.9.0 → 0.9.1 ([#112](https://github.com/CramBK/mdns-scanner/pull/112))
+- `strum`: 0.27.1 → 0.27.2 ([#112](https://github.com/CramBK/mdns-scanner/pull/112))
+- `toml_edit`: 0.23.1 → 0.23.2 ([#112](https://github.com/CramBK/mdns-scanner/pull/112))
 
 ## [0.20.0] - 2025-07-21
 
@@ -574,7 +574,7 @@ This release is primarily a maintenance update, but it includes a major version 
 ### Changed
 
 - Significantly reduce binary size by scrutinizing dependencies
-- To simplify installation from source with the default profile, `jemalloc` is feature-gated. While it's included in prebuilt binaries, users installing from source must explicitly enable the `jemalloc` feature to use it instead of the system allocator, i.e.: `cargo install --git https://github.com/CramBL/mdns-scanner mdns-scanner --features jemalloc`
+- To simplify installation from source with the default profile, `jemalloc` is feature-gated. While it's included in prebuilt binaries, users installing from source must explicitly enable the `jemalloc` feature to use it instead of the system allocator, i.e.: `cargo install --git https://github.com/CramBK/mdns-scanner mdns-scanner --features jemalloc`
 
 ## [0.12.1] - 2025-06-15
 
