@@ -1,0 +1,45 @@
+name: groma publish
+
+on:
+  # Safe here: no pull request code is checked out or run, the analysis artifact is
+  # downloaded outside the workspace, and groma refuses an analysis that was not
+  # produced for the commit GitHub reports.
+  workflow_run: # zizmor: ignore[dangerous-triggers]
+    workflows: [groma analyze]
+    types: [completed]
+
+permissions: {}
+
+concurrency:
+  group: groma-publish-${{ github.event.workflow_run.head_repository.full_name }}-${{ github.event.workflow_run.head_branch }}
+  cancel-in-progress: true
+
+jobs:
+  publish:
+    name: Publish labels and summary comment
+    if: >-
+      github.event.workflow_run.event == 'pull_request' &&
+      github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      actions: read # download the analysis artifact from the analyze run
+      contents: read
+      issues: write # create missing labels in the repository
+      pull-requests: write # set labels and the summary comment on the pull request
+    steps:
+      # Only the trusted config is needed from the default branch.
+      - name: Checkout config
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            .groma.toml
+            .github/groma.toml
+          sparse-checkout-cone-mode: false
+
+      - name: Publish
+        uses: CramBK/groma-action@v1
+        with:
+          command: publish
+          version: "0.8.4"
