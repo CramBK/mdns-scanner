@@ -1968,7 +1968,7 @@ dependencies = [
 
 [[package]]
 name = "mdns-scanner"
-version = "1.0.2"
+version = "1.0.3"
 dependencies = [
  "axoupdater",
  "color-eyre",
@@ -1991,7 +1991,7 @@ dependencies = [
 
 [[package]]
 name = "mds-cli"
-version = "1.0.2"
+version = "1.0.3"
 dependencies = [
  "clap",
  "mds-default",
@@ -2011,7 +2011,7 @@ dependencies = [
 
 [[package]]
 name = "mds-config"
-version = "1.0.2"
+version = "1.0.3"
 dependencies = [
  "config",
  "dirs",
@@ -2031,7 +2031,7 @@ dependencies = [
 
 [[package]]
 name = "mds-default"
-version = "1.0.2"
+version = "1.0.3"
 dependencies = [
  "pastey",
  "pretty_assertions",
@@ -2067,7 +2067,7 @@ dependencies = [
 
 [[package]]
 name = "mds-keybindings"
-version = "1.0.2"
+version = "1.0.3"
 dependencies = [
  "dirs",
  "insta",
@@ -2113,7 +2113,7 @@ dependencies = [
 
 [[package]]
 name = "mds-tui"
-version = "1.0.2"
+version = "1.0.3"
 dependencies = [
  "arboard",
  "color-eyre",

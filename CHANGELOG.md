@@ -2,6 +2,8 @@
 
 ## [unreleased]
 
+## [1.0.3] - 2026-12-29
+
 ### Added
 
 - Add `groma` for AST-aware pull request labels and summary comments.
