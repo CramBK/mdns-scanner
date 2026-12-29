@@ -8,7 +8,6 @@ license.workspace = true
 authors.workspace = true
 edition.workspace = true
 readme.workspace = true
-homepage.workspace = true
 repository.workspace = true
 rust-version.workspace = true
 
@@ -20,7 +19,7 @@ mds-log.workspace = true
 ratatui.workspace = true
 color-eyre.workspace = true
 semver.workspace = true
-tokio = { version = "1.52.3", default-features = false }
+tokio = { version = "1.52.3", default-features = false, optional = true }
 axoupdater = { workspace = true, features = [
     "github_releases",
 ], optional = true }
@@ -71,7 +70,7 @@ dist = ["jemalloc", "self-update", "clipboard"]
 jemalloc = ["tikv-jemallocator"]
 # Adds self-update functionality. This feature is only enabled for the cargo-dist installer
 # and should be left unselected when building mdns-scanner for package managers.
-self-update = ["axoupdater", "mds-cli/self-update"]
+self-update = ["axoupdater", "mds-cli/self-update", "tokio"]
 
 [workspace]
 members = [
@@ -94,7 +93,6 @@ edition = "2024"
 license = "MIT OR Apache-2.0"
 authors = ["Marc Beck König <mgit@tuta.io>"]
 readme = "README.md"
-homepage = "https://github.com/CramBK/mdns-scanner"
 repository = "https://github.com/CramBK/mdns-scanner"
 rust-version = "1.95.0"
 
@@ -183,7 +181,6 @@ flat_map_option = "warn"
 float_cmp_const = "warn"
 fn_params_excessive_bools = "warn"
 fn_to_numeric_cast_any = "warn"
-from_iter_instead_of_collect = "warn"
 get_unwrap = "warn"
 if_let_mutex = "warn"
 implicit_clone = "warn"
@@ -240,3 +237,6 @@ format_push_string = "warn"
 ref_option = "warn"
 needless_raw_string_hashes = "warn"
 ignored_unit_patterns = "warn"
+
+[lints]
+workspace = true

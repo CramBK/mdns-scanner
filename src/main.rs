@@ -25,7 +25,7 @@ fn main() -> color_eyre::Result<()> {
 
     mds_tui::plumbing::install_panic_hook();
     let terminal = mds_tui::plumbing::init_terminal()?;
-    run::run(terminal, cfg, keybindings)?;
+    run::run(terminal, cfg, &keybindings)?;
     mds_tui::plumbing::restore_terminal()?;
     Ok(())
 }

@@ -27,6 +27,7 @@
 - `tikv-jemallocator`: 0.7.0 → 0.8.0 (bundles jemalloc 5.4.0)
 - Run `cargo update`, refreshing the lockfile to the latest MSRV-compatible versions.
 - Update Rust from 1.97.1 to 1.101.0
+- Make `tokio` optional and gate it behind the `self-update` feature.
 
 ## [1.0.2] - 2026-10-29
 

@@ -23,11 +23,11 @@ fn poll_key_event(timeout: Duration) -> io::Result<Option<KeyEvent>> {
 pub(crate) fn run(
     mut terminal: Terminal<impl Backend>,
     cfg: AppConfig,
-    keybindings: KeyBindings,
+    keybindings: &KeyBindings,
 ) -> color_eyre::Result<()> {
     let (logger, log_rx) = setup_logger(cfg.ui.log_level.as_str().try_into()?);
     let backend = mds_tui::ScanBackend::launch(cfg);
-    let mut model = mds_tui::Model::new(&keybindings, app_version(), (logger, log_rx), backend);
+    let mut model = mds_tui::Model::new(keybindings, app_version(), (logger, log_rx), backend);
 
     while !model.is_done() {
         terminal
