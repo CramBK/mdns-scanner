@@ -29,7 +29,7 @@ EOF
 }
 
 crate=mdns-scanner
-url=https://github.com/CramBL/mdns-scanner
+url=https://github.com/CramBK/mdns-scanner
 releases=$url/releases
 
 say() {
@@ -115,7 +115,7 @@ fi
 
 if [ -z "${tag-}" ]; then
     tag=$(
-        download https://api.github.com/repos/CramBL/mdns-scanner/releases/latest - |
+        download https://api.github.com/repos/CramBK/mdns-scanner/releases/latest - |
         grep tag_name |
         cut -d'"' -f4
     )

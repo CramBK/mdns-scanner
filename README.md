@@ -7,14 +7,14 @@
 </h1>
 
 <div align="center">
-    <a href="https://github.com/CramBL/mdns-scanner/releases" title="Latest Stable GitHub Release">
-      <img src="https://img.shields.io/github/release/CramBL/mdns-scanner/all.svg?style=flat&logo=github&logoColor=white&color=blue&label=Latest%20Release" alt="GitHub release">
+    <a href="https://github.com/CramBK/mdns-scanner/releases" title="Latest Stable GitHub Release">
+      <img src="https://img.shields.io/github/release/CramBK/mdns-scanner/all.svg?style=flat&logo=github&logoColor=white&color=blue&label=Latest%20Release" alt="GitHub release">
     </a>
-    <a href=https://github.com/CramBL/mdns-scanner/actions>
-    <img src=https://github.com/CramBL/mdns-scanner/actions/workflows/CI.yml/badge.svg alt="CI status">
+    <a href=https://github.com/CramBK/mdns-scanner/actions>
+    <img src=https://github.com/CramBK/mdns-scanner/actions/workflows/CI.yml/badge.svg alt="CI status">
   </a>
-    <a href=https://codecov.io/github/CramBL/mdns-scanner>
-    <img src=https://codecov.io/github/CramBL/mdns-scanner/graph/badge.svg?token=TxW5dzMN0w alt=codecov>
+    <a href=https://codecov.io/github/CramBK/mdns-scanner>
+    <img src=https://codecov.io/github/CramBK/mdns-scanner/graph/badge.svg?token=TxW5dzMN0w alt=codecov>
   </a>
 </div>
 <div align="center">
@@ -39,18 +39,18 @@ Scan a network and create a list of IPs and associated hostnames, including DNS-
 
 ### 📥 Prebuilt binaries
 
-Prebuilt binaries for Linux, MacOS, and Windows can be found on [the releases page](https://github.com/CramBL/mdns-scanner/releases).
+Prebuilt binaries for Linux, MacOS, and Windows can be found on [the releases page](https://github.com/CramBK/mdns-scanner/releases).
 
 Install the latest version with the standalone installer:
 
 ```bash
 # On 🍎 macOS and 🐧 Linux.
-curl --proto '=https' --tlsv1.2 -LsSf https://github.com/CramBL/mdns-scanner/releases/latest/download/mdns-scanner-installer.sh | sh
+curl --proto '=https' --tlsv1.2 -LsSf https://github.com/CramBK/mdns-scanner/releases/latest/download/mdns-scanner-installer.sh | sh
 ```
 
 ```bash
 # On 🖥️ Windows.
-powershell -ExecutionPolicy Bypass -c "irm https://github.com/CramBL/mdns-scanner/releases/latest/download/mdns-scanner-installer.ps1 | iex"
+powershell -ExecutionPolicy Bypass -c "irm https://github.com/CramBK/mdns-scanner/releases/latest/download/mdns-scanner-installer.ps1 | iex"
 ```
 
 If installed via the standalone installer, `mdns-scanner` can update itself to the latest version:
@@ -62,7 +62,7 @@ mdns-scanner update
 ### With `homebrew`
 
 ```console
-brew install CramBL/tap/mdns-scanner
+brew install CramBK/tap/mdns-scanner
 ```
 
 ### With `cargo`
@@ -70,7 +70,7 @@ brew install CramBL/tap/mdns-scanner
 `mdns-scanner` is available via Cargo, but must be built from Git rather than [crates.io](https://crates.io/) due to its dependency on unpublished crates.
 
 ```console
-cargo install --git https://github.com/CramBL/mdns-scanner mdns-scanner
+cargo install --git https://github.com/CramBK/mdns-scanner mdns-scanner
 ```
 
 ### On Android with Termux
@@ -81,7 +81,7 @@ Install Rust in Termux, then build and install `mdns-scanner` with Cargo:
 
 ```console
 pkg install rust
-cargo install --git https://github.com/CramBL/mdns-scanner mdns-scanner
+cargo install --git https://github.com/CramBK/mdns-scanner mdns-scanner
 ```
 
 ## Quickstart

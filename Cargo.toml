@@ -94,8 +94,8 @@ edition = "2024"
 license = "MIT OR Apache-2.0"
 authors = ["Marc Beck König <mgit@tuta.io>"]
 readme = "README.md"
-homepage = "https://github.com/CramBL/mdns-scanner"
-repository = "https://github.com/CramBL/mdns-scanner"
+homepage = "https://github.com/CramBK/mdns-scanner"
+repository = "https://github.com/CramBK/mdns-scanner"
 rust-version = "1.95.0"
 
 [workspace.dependencies]

@@ -41,7 +41,7 @@ fn test_self_update_ci() {
     let args = RuntestArgs {
         app_name: APP_NAME.to_owned(),
         package: APP_NAME.to_owned(),
-        owner: "CramBL".to_owned(),
+        owner: "CramBK".to_owned(),
         bin,
         binaries: vec![APP_NAME.to_owned()],
         args: vec!["update".to_owned()],
