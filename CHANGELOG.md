@@ -19,6 +19,9 @@
 - `pin-project-lite`: 0.2.17 → 0.2.19 ([#339](https://github.com/CramBK/mdns-scanner/pull/339))
 - Replace unmaintained `chrono` with `jiff` for log timestamps.
 - `serde_json`: 1.0.154 → 1.0.157 (fixes [RUSTSEC-2026-0649](https://osv.dev/vulnerability/RUSTSEC-2026-0649), [RUSTSEC-2026-0650](https://osv.dev/vulnerability/RUSTSEC-2026-0650), [RUSTSEC-2026-0659](https://osv.dev/vulnerability/RUSTSEC-2026-0659))
+- `mimalloc`: 0.1.52 → 3.7.3
+- `tikv-jemallocator`: 0.7.0 → 0.8.0 (bundles jemalloc 5.4.0)
+- Run `cargo update`, refreshing the lockfile to the latest MSRV-compatible versions.
 
 ## [1.0.2] - 2026-10-29
 
